@@ -71,13 +71,10 @@ I'm a first-year Computer Engineering student building a rigorous foundation in 
 | `quantum-algorithms` | Classic quantum algorithms implemented and explained in Qiskit | 🔜 Planned |
 | `linear-algebra-notes` | Notes and exercises on the math behind quantum computing | 🔜 Planned |
 
-## GitHub Stats
+## GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nquocvu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nquocvu&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=nquocvu&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+  <img width="600" src="https://streak-stats.demolab.com?user=nquocvu&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak"/>
 </div>
 
 ## Connect
